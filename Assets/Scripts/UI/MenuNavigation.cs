@@ -7,6 +7,7 @@ public class MenuNavigation : MonoBehaviour
     [SerializeField] private string creditsSceneName = "Credits";
     [SerializeField] private string mainMenuSceneName = "MainMenu";
     [SerializeField] private string leaderboardSceneName = "Leaderboard";
+    [SerializeField] private string shipHangarSceneName = "ShipHangar";
 
     public void PlayGame()
     {
@@ -30,5 +31,11 @@ public class MenuNavigation : MonoBehaviour
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(leaderboardSceneName);
+    }
+    
+    public void OpenShipHangar()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(shipHangarSceneName);
     }
 }
