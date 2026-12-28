@@ -12,6 +12,12 @@ public class ShipManager : MonoBehaviour
         public int price;
         [TextArea(2, 4)]
         public string shipDescription;
+        
+        [Header("Collider Settings")]
+        public Vector2 colliderOffset;
+        public Vector2 colliderSize = new Vector2(1f, 1f);
+
+        [Header()]
     }
 
     public Ship[] ships;

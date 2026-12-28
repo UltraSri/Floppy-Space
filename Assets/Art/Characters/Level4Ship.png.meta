@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bcc7f2ed50b47a140a7c7ffd487d3cb8
+guid: 7571a7b59d8cef04db522f87c7a45757
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8129437704187861113
-    second: Space Ship Game Sprites_0
+      213: -3157474361787577455
+    second: Ship 4_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Space Ship Game Sprites_0
+      name: Ship 4_0
       rect:
         serializedVersion: 2
-        x: 23
-        y: 45
-        width: 741
-        height: 311
+        x: 0
+        y: 0
+        width: 834
+        height: 361
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 978d8c5358091d070800000000000000
-      internalID: 8129437704187861113
+      spriteID: 19b8f360cc56e24d0800000000000000
+      internalID: -3157474361787577455
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Space Ship Game Sprites_0: 8129437704187861113
+      Ship 4_0: -3157474361787577455
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
