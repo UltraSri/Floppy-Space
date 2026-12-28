@@ -2625,28 +2625,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1540314993}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cb5e2ae1169bfe4e8f4af8cab023856, type: 3}
+  m_Script: {fileID: 11500000, guid: d370e3facb1136d47969205f7a3b08f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShipManager
-  ships:
-  - shipName: Default Ship
-    shipSprite: {fileID: 7851470227991654557, guid: 61d980bfb6193bf4aafa677363dea229, type: 3}
-    price: 0
-  - shipName: Falcon
-    shipSprite: {fileID: -2273018258377519879, guid: 2b104570eb7646e498f57b7754a18964, type: 3}
-    price: 25
-  - shipName: Nebula
-    shipSprite: {fileID: 1546475038273394403, guid: 9103d577ed3fea245ad3ce491fb2124f, type: 3}
-    price: 75
-  - shipName: Phantom
-    shipSprite: {fileID: 8129437704187861113, guid: bcc7f2ed50b47a140a7c7ffd487d3cb8, type: 3}
-    price: 125
-  - shipName: Galaxy
-    shipSprite: {fileID: -6648512922490643874, guid: bdb0244a07aeb834ca218854cbd0486c, type: 3}
-    price: 150
-  - shipName: Supernova
-    shipSprite: {fileID: -46754549841141693, guid: 727f5838593ebc640a2b406d59247aa1, type: 3}
-    price: 200
+  ships: []
 --- !u!4 &1540314995
 Transform:
   m_ObjectHideFlags: 0

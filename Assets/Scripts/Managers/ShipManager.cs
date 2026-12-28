@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityPipeline.Microsoft.CodeAnalysis.CSharp.Syntax;
 
 public class ShipManager : MonoBehaviour
 {
@@ -11,6 +10,8 @@ public class ShipManager : MonoBehaviour
         public string shipName;
         public Sprite shipSprite;
         public int price;
+        [TextArea(2, 4)]
+        public string shipDescription;
     }
 
     public Ship[] ships;
@@ -32,7 +33,7 @@ public class ShipManager : MonoBehaviour
 
         unlockedShips = new bool[ships.Length];
 
-        for(int i = 0; 1 < ships.Length; i++)
+        for(int i = 0; i < ships.Length; i++)
         {
             unlockedShips[i] = PlayerPrefs.GetInt("ShipUnlocked_" + i, i == 0 ? 1 : 0) == 1;
         }

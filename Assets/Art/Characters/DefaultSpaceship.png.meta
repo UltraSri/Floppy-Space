@@ -108,9 +108,9 @@ TextureImporter:
       name: Spaceship_0
       rect:
         serializedVersion: 2
-        x: 280
+        x: 292
         y: 184
-        width: 328
+        width: 316
         height: 232
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
