@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 727f5838593ebc640a2b406d59247aa1
+guid: 3358c26cfb5ae6d4e84a8a43810cb2bb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -46754549841141693
-    second: Screenshot 2026-12-25 215411_0
+      213: -8321719537526933235
+    second: Neon Twinships on a Tactical Grid_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 50
+  spritePixelsToUnits: 200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -102,23 +102,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Screenshot 2026-12-25 215411_0
+      name: Neon Twinships on a Tactical Grid_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 3
-        width: 119
-        height: 125
+        x: 0
+        y: 0
+        width: 683
+        height: 659
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 340e5111cf4e95ff0800000000000000
-      internalID: -46754549841141693
+      spriteID: d097745cb20538c80800000000000000
+      internalID: -8321719537526933235
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 73a142fdac230b343ae604f7f092547d
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Screenshot 2026-12-25 215411_0: -46754549841141693
+      Neon Twinships on a Tactical Grid_0: -8321719537526933235
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

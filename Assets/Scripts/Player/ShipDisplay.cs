@@ -4,14 +4,11 @@ using UnityEngine;
 public class ShipDisplay : MonoBehaviour
 {
     [SerializeField] private SpriteRenderer shipRenderer;
+    [SerializeField] private SpriteRenderer firstDentRenderer;
+    [SerializeField] private SpriteRenderer secondDentRenderer;
     [SerializeField] private PolygonCollider2D shipCollider;
 
     private void Start()
-    {
-        UpdateShip();
-    }
-
-    private void OnEnable()
     {
         UpdateShip();
     }
@@ -36,6 +33,9 @@ public class ShipDisplay : MonoBehaviour
         ShipManager.Ship ship = ShipManager.Instance.ships[selectedShip];
 
         shipRenderer.sprite = ship.shipSprite;
+        firstDentRenderer.sprite = ship.firstDentSprite;
+        secondDentRenderer.sprite = ship.secondDentSprite;
+        Debug.Log("Ship: " + ship.shipName + " | Second dent: " + (secondDentRenderer.sprite != null ? secondDentRenderer.sprite.name : "Missing"));
 
         shipCollider.pathCount = shipRenderer.sprite.GetPhysicsShapeCount();
 

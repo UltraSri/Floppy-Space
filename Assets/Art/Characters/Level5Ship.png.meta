@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bdb0244a07aeb834ca218854cbd0486c
+guid: f24c211391bd19d448fdc890bbef2b1a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6648512922490643874
-    second: Screenshot 2026-12-25 215328_0
+      213: -7120436169717931700
+    second: Level 5 Ship_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 35
+  spritePixelsToUnits: 200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Screenshot 2026-12-25 215328_0
+      name: Level 5 Ship_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 4
-        width: 102
-        height: 122
+        y: 0
+        width: 718
+        height: 698
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e5ad95ae8bcbbb3a0800000000000000
-      internalID: -6648512922490643874
+      spriteID: c41ae1287012f2d90800000000000000
+      internalID: -7120436169717931700
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Screenshot 2026-12-25 215328_0: -6648512922490643874
+      Level 5 Ship_0: -7120436169717931700
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

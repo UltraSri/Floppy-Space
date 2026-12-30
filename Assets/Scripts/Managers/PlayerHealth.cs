@@ -216,19 +216,24 @@ public class PlayerHealth : MonoBehaviour
     public bool IsDead => currentHearts <= 0;
 
     private void UpdateDamageVisuals()
+{
+    int heartsLost = maxHearts - currentHearts;
+
+    if(shipSprite != null)
     {
-        int heartsLost = maxHearts - currentHearts;
-
-        if(firstDent != null)
-        {
-            firstDent.SetActive(heartsLost >= 1 && IsAlive);
-        }
-
-        if(secondDent != null)
-        {
-            secondDent.SetActive(heartsLost >= 2 && IsAlive);
-        }
+        shipSprite.enabled = heartsLost < 2 && IsAlive;
     }
+
+    if(firstDent != null)
+    {
+        firstDent.SetActive(heartsLost == 1 && IsAlive);
+    }
+
+    if(secondDent != null)
+    {
+        secondDent.SetActive(heartsLost >= 2 && IsAlive);
+    }
+}
 
     private void Explode()
 {

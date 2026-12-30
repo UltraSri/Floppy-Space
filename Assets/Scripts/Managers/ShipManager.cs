@@ -17,7 +17,9 @@ public class ShipManager : MonoBehaviour
         public Vector2 colliderOffset;
         public Vector2 colliderSize = new Vector2(1f, 1f);
 
-        [Header()]
+        [Header("Damage Sprites")]
+        public Sprite firstDentSprite;
+        public Sprite secondDentSprite;
     }
 
     public Ship[] ships;
