@@ -52,6 +52,12 @@ public class EnvironmentManager : MonoBehaviour
 
         currentEnvironmentIndex = index;
         StartCoroutine(TransitionBackground(index));
+
+        if(AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayEnvironmentMusic(index);
+        }
+        
         Debug.Log("Environment changed to: " + environments[index].environmentName);
     }
 
