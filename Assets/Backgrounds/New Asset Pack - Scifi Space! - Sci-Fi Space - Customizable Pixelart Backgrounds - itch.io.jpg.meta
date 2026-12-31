@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6962e7ad177034049a9faa463fd4fc33
+guid: d450a4cff10b3794fa399053f0080913
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5931842347579807508
-    second: New Piskel-1.png_0
+      213: -1114003175335459909
+    second: New Asset Pack - Scifi Space! - Sci-Fi Space - Customizable Pixelart Backgrounds - itch.io_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 650
+  spritePixelsToUnits: 800
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -102,23 +102,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: New Piskel-1.png_0
+      name: New Asset Pack - Scifi Space! - Sci-Fi Space - Customizable Pixelart Backgrounds - itch.io_0
       rect:
         serializedVersion: 2
-        x: 1
+        x: 0
         y: 0
-        width: 479
-        height: 270
-      alignment: 9
-      pivot: {x: 0.47580877, y: 0.5480881}
+        width: 630
+        height: 500
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4171d17df23225250800000000000000
-      internalID: 5931842347579807508
+      spriteID: bb30977a3044a80f0800000000000000
+      internalID: -1114003175335459909
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 04b07a6cb556bdf439bb7154e9a0b71c
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      New Piskel-1.png_0: 5931842347579807508
+      New Asset Pack - Scifi Space! - Sci-Fi Space - Customizable Pixelart Backgrounds - itch.io_0: -1114003175335459909
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
